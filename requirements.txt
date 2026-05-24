@@ -1,0 +1,11 @@
+streamlit>=1.32.0
+pandas>=2.1.0
+openpyxl>=3.1.2
+xlrd>=2.0.1
+fuzzywuzzy>=0.18.0
+python-Levenshtein>=0.25.0
+numpy>=1.26.0
+plotly>=5.18.0
+xlsxwriter>=3.1.9
+sqlite3-api>=2.0.1
+statsmodels>=0.14.0
